@@ -17,7 +17,7 @@ class KawsaraSettingSeeder extends Seeder
         DB::table('general_settings')->updateOrInsert(
             ['id' => 1],
             [
-                'site_name' => 'Kawsara',
+                'site_name' => 'MinWax By LMD',
                 'layout' => 'LTR',
                 'contact_email' => 'contact@kawsara-sn.com',
                 'contact_phone' => '+221 33 123 45 67',
@@ -44,9 +44,9 @@ class KawsaraSettingSeeder extends Seeder
             [
                 'logo' => 'uploads/logo.svg',
                 'phone' => '+221 33 123 45 67',
-                'email' => 'contact@kawsara-sn.com',
+                'email' => 'contact@minwaxbylmd.com',
                 'address' => 'Dakar, Senegal',
-                'copyright' => '© 2024 Kawsara SN. All Rights Reserved.'
+                'copyright' => '© 2024 MinWax By LMD. All Rights Reserved.'
             ]
         );
 

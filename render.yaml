@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: kawsara-ecommerce
+    name: minwax-by-lmd
     env: php
     buildCommand: |
       composer install --no-interaction --prefer-dist --optimize-autoloader
